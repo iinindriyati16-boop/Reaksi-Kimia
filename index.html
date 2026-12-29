@@ -1,0 +1,2561 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahan Ajar IPA Interaktif: Reaksi Kimia &amp; Persamaan Reaksi (Kelas IX SMP) | Ibu Iin Indriyati</title>
+    <style>
+        /* =========================================================================
+           1. VARIABEL PALET WARNA KIMIA MODERN & RESET (100% OFFLINE-READY)
+           ========================================================================= */
+        :root {
+            --indigo-main: #4F46E5;
+            --indigo-dark: #3730A3;
+            --indigo-light: #EEF2FF;
+            --indigo-border: #C7D2FE;
+
+            --cyan-main: #0891B2;
+            --cyan-dark: #155E75;
+            --cyan-light: #ECFEFF;
+            --cyan-border: #A5F3FC;
+
+            --emerald-main: #059669;
+            --emerald-dark: #065F46;
+            --emerald-light: #ECFDF5;
+            --emerald-border: #A7F3D0;
+
+            --amber-main: #D97706;
+            --amber-light: #FFFBEB;
+            --amber-border: #FDE68A;
+
+            --rose-main: #E11D48;
+            --rose-light: #FFF1F2;
+            --rose-border: #FECDD3;
+
+            --bg-soft: #F8FAFC;
+            --card-white: #FFFFFF;
+            --text-dark: #0F172A;
+            --text-body: #334155;
+            --text-muted: #64748B;
+            --border-subtle: #E2E8F0;
+
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.06);
+            --shadow-md: 0 12px 28px rgba(79, 70, 229, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-soft);
+            background-image: radial-gradient(circle at 10% 10%, rgba(79, 70, 229, 0.05) 0%, transparent 45%),
+                              radial-gradient(circle at 90% 90%, rgba(8, 145, 178, 0.06) 0%, transparent 45%);
+            color: var(--text-body);
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 1160px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* =========================================================================
+           2. HEADER & NAVIGASI 4 TAB UTAMA
+           ========================================================================= */
+        header {
+            background: linear-gradient(125deg, #312E81 0%, var(--indigo-main) 50%, var(--cyan-main) 100%);
+            color: #FFFFFF;
+            padding: 1.2rem 1rem 1rem;
+            box-shadow: 0 4px 22px rgba(49, 46, 129, 0.28);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .brand-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1.5px solid rgba(255, 255, 255, 0.42);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.9rem;
+            flex-shrink: 0;
+        }
+
+        .meta-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .meta-pill {
+            display: inline-block;
+            background: rgba(15, 23, 42, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            padding: 0.14rem 0.68rem;
+            border-radius: 999px;
+            font-size: 0.71rem;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            color: #E0E7FF;
+        }
+
+        .header-title {
+            font-size: 1.32rem;
+            font-weight: 800;
+            line-height: 1.25;
+            color: #FFFFFF;
+        }
+
+        .teacher-credit {
+            font-size: 0.86rem;
+            margin-top: 0.25rem;
+            color: #E0F2FE;
+        }
+
+        .teacher-credit strong {
+            background: #FEF08A;
+            color: #0F172A;
+            padding: 0.14rem 0.65rem;
+            border-radius: 6px;
+            font-weight: 800;
+        }
+
+        .btn-print {
+            background: rgba(255, 255, 255, 0.16);
+            color: #FFFFFF;
+            border: 1.5px solid rgba(255, 255, 255, 0.5);
+            padding: 0.6rem 1.05rem;
+            border-radius: 11px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.2s;
+        }
+
+        .btn-print:hover {
+            background: #FFFFFF;
+            color: var(--indigo-dark);
+        }
+
+        .nav-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            background: rgba(15, 23, 42, 0.36);
+            padding: 0.4rem;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: #E2E8F0;
+            padding: 0.68rem 0.7rem;
+            border-radius: 10px;
+            font-size: 0.83rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.14);
+            color: #FFFFFF;
+        }
+
+        .tab-btn.active {
+            background: #FFFFFF;
+            color: var(--indigo-dark);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+        }
+
+        /* =========================================================================
+           3. KARTU MATERI, CALLOUT & KOMPONEN INTERAKTIF TAB 1
+           ========================================================================= */
+        main {
+            flex: 1;
+            padding: 1.75rem 1rem 3rem;
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeIn 0.35s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: var(--card-white);
+            border-radius: var(--radius-lg);
+            padding: 1.55rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-subtle);
+            margin-bottom: 1.5rem;
+        }
+
+        .pill {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.24rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.5rem;
+        }
+
+        .pill-indigo { background: var(--indigo-light); color: var(--indigo-main); border: 1px solid var(--indigo-border); }
+        .pill-cyan { background: var(--cyan-light); color: var(--cyan-main); border: 1px solid var(--cyan-border); }
+        .pill-emerald { background: var(--emerald-light); color: var(--emerald-main); border: 1px solid var(--emerald-border); }
+        .pill-amber { background: var(--amber-light); color: var(--amber-main); border: 1px solid var(--amber-border); }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.35rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.25rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.1rem;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.9rem;
+        }
+
+        .callout-indigo {
+            background: var(--indigo-light);
+            border: 1.5px solid var(--indigo-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: #1E1B4B;
+        }
+
+        .callout-cyan {
+            background: var(--cyan-light);
+            border: 1.5px solid var(--cyan-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: #164E63;
+        }
+
+        .callout-emerald {
+            background: var(--emerald-light);
+            border: 1.5px solid var(--emerald-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: #064E3B;
+        }
+
+        .callout-amber {
+            background: var(--amber-light);
+            border: 1.5px solid var(--amber-border);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            color: #78350F;
+        }
+
+        /* Diagram Persamaan Reaksi (Reaktan -> Produk) */
+        .eq-anatomy-box {
+            background: #0F172A;
+            color: #F8FAFC;
+            border-radius: 14px;
+            padding: 1.2rem;
+            margin: 0.9rem 0;
+            border: 1.5px solid #334155;
+        }
+
+        .eq-main-line {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.85rem;
+            font-size: 1.35rem;
+            font-weight: 800;
+            padding: 0.75rem;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 10px;
+            margin-bottom: 0.85rem;
+        }
+
+        .eq-part-reaktan {
+            color: #93C5FD;
+            border-bottom: 3px solid #3B82F6;
+            padding-bottom: 0.2rem;
+        }
+
+        .eq-part-arrow {
+            color: #FEF08A;
+            font-size: 1.6rem;
+        }
+
+        .eq-part-produk {
+            color: #6EE7B7;
+            border-bottom: 3px solid #10B981;
+            padding-bottom: 0.2rem;
+        }
+
+        .concept-cards-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.85rem;
+            margin-top: 0.85rem;
+        }
+
+        .concept-btn {
+            background: #F8FAFC;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 12px;
+            padding: 0.85rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .concept-btn:hover {
+            border-color: var(--indigo-main);
+            background: var(--indigo-light);
+        }
+
+        .concept-btn.active {
+            background: var(--indigo-light);
+            border-color: var(--indigo-main);
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.14);
+        }
+
+        /* 4 Ciri Reaksi Kimia dengan Simulasi Visual Mini */
+        .ciri-btn {
+            background: #FFFFFF;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 13px;
+            padding: 0.95rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .ciri-btn:hover {
+            border-color: var(--cyan-main);
+            transform: translateY(-2px);
+        }
+
+        .ciri-btn.active {
+            background: var(--cyan-light);
+            border-color: var(--cyan-main);
+            box-shadow: 0 4px 12px rgba(8, 145, 178, 0.15);
+        }
+
+        .mini-sim-stage {
+            background: #0F172A;
+            color: #F8FAFC;
+            border-radius: 14px;
+            padding: 1.15rem;
+            margin-top: 1rem;
+            border: 1.5px solid #334155;
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            gap: 1.25rem;
+            align-items: center;
+        }
+
+        /* Filter Jenis-Jenis Reaksi Kimia */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin: 0.75rem 0 1rem;
+        }
+
+        .filter-btn {
+            background: #F1F5F9;
+            border: 1.5px solid #CBD5E1;
+            color: #334155;
+            padding: 0.48rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.81rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.18s;
+        }
+
+        .filter-btn.active {
+            background: var(--indigo-main);
+            border-color: var(--indigo-main);
+            color: #FFFFFF;
+        }
+
+        .rx-type-card {
+            background: #FFFFFF;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 14px;
+            padding: 1.1rem;
+            transition: transform 0.15s;
+        }
+
+        .rx-type-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--indigo-main);
+        }
+
+        .rx-formula-pill {
+            background: #F8FAFC;
+            border: 1.5px dashed var(--indigo-main);
+            border-radius: 9px;
+            padding: 0.55rem 0.75rem;
+            font-weight: 800;
+            font-size: 0.92rem;
+            color: var(--indigo-dark);
+            margin: 0.55rem 0;
+            text-align: center;
+        }
+
+        /* =========================================================================
+           4. TAB 2: LAB VIRTUAL PENYETARAAN REAKSI & HUKUM LAVOISIER
+           ========================================================================= */
+        .lab-panel {
+            background: linear-gradient(135deg, #EEF2FF 0%, #FFFFFF 55%, #ECFEFF 100%);
+            border: 2px solid var(--indigo-border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .eq-selector-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.55rem;
+            margin: 0.85rem 0 1.1rem;
+        }
+
+        .eq-sel-btn {
+            background: #FFFFFF;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 10px;
+            padding: 0.6rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.18s;
+        }
+
+        .eq-sel-btn:hover {
+            border-color: var(--indigo-main);
+        }
+
+        .eq-sel-btn.active {
+            background: var(--indigo-main);
+            border-color: var(--indigo-main);
+            color: #FFFFFF;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.24);
+        }
+
+        .eq-sel-btn span {
+            display: block;
+            font-size: 0.72rem;
+            opacity: 0.85;
+        }
+
+        /* Panggung Penyetaraan Interaktif */
+        .balancer-stage {
+            background: #0F172A;
+            color: #F8FAFC;
+            border-radius: 16px;
+            padding: 1.35rem;
+            border: 1.5px solid #334155;
+            margin-bottom: 1rem;
+        }
+
+        .balancer-equation-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 0.85rem;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            margin-bottom: 1.1rem;
+        }
+
+        .species-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            background: rgba(30, 41, 59, 0.9);
+            border: 1.5px solid #475569;
+            padding: 0.5rem 0.75rem;
+            border-radius: 11px;
+        }
+
+        .species-box.reaktan { border-color: #3B82F6; }
+        .species-box.produk { border-color: #10B981; }
+
+        .coef-ctrl {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            background: #0F172A;
+            padding: 0.2rem 0.35rem;
+            border-radius: 8px;
+            border: 1px solid #64748B;
+        }
+
+        .coef-btn {
+            width: 26px;
+            height: 26px;
+            border-radius: 6px;
+            border: none;
+            background: var(--indigo-main);
+            color: #FFFFFF;
+            font-weight: 900;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .coef-btn:hover { background: var(--cyan-main); }
+
+        .coef-val {
+            min-width: 24px;
+            text-align: center;
+            font-size: 1.15rem;
+            font-weight: 900;
+            color: #FEF08A;
+        }
+
+        .chem-formula-txt {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #FFFFFF;
+        }
+
+        .op-symbol {
+            font-size: 1.35rem;
+            font-weight: 900;
+            color: #94A3B8;
+        }
+
+        .op-arrow {
+            font-size: 1.65rem;
+            font-weight: 900;
+            color: #FEF08A;
+            padding: 0 0.35rem;
+        }
+
+        /* Penghitung Atom Reaktan vs Produk & Bar Keseimbangan */
+        .atom-tally-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 0.75rem;
+        }
+
+        .atom-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1.5px solid rgba(255, 255, 255, 0.16);
+            border-radius: 12px;
+            padding: 0.75rem;
+        }
+
+        .atom-card.balanced {
+            border-color: #10B981;
+            background: rgba(16, 185, 129, 0.14);
+        }
+
+        .atom-card.unbalanced {
+            border-color: #F59E0B;
+            background: rgba(245, 158, 11, 0.12);
+        }
+
+        .atom-bar-compare {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.45rem;
+            font-size: 0.84rem;
+            font-weight: 800;
+        }
+
+        .bar-left-wrap {
+            background: #1E293B;
+            height: 12px;
+            border-radius: 999px;
+            overflow: hidden;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .bar-right-wrap {
+            background: #1E293B;
+            height: 12px;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .bar-fill-l { height: 100%; background: #3B82F6; transition: width 0.25s; }
+        .bar-fill-r { height: 100%; background: #10B981; transition: width 0.25s; }
+
+        .balancer-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .btn-action-lab {
+            border: none;
+            padding: 0.65rem 1.15rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: transform 0.12s;
+        }
+
+        .btn-action-lab:active { transform: scale(0.97); }
+        .btn-check-bal { background: var(--emerald-main); color: #FFFFFF; }
+        .btn-reset-bal { background: #475569; color: #FFFFFF; }
+        .btn-mix-chem { background: var(--indigo-main); color: #FFFFFF; }
+
+        .bal-feedback {
+            padding: 0.75rem 1rem;
+            border-radius: 11px;
+            font-size: 0.86rem;
+            font-weight: 700;
+            display: none;
+            margin-top: 0.85rem;
+        }
+
+        /* Simulasi 2: Eksperimen Ciri Reaksi & Hukum Lavoisier */
+        .lavoisier-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 1.25rem;
+            align-items: stretch;
+        }
+
+        .exp-choice-btn {
+            width: 100%;
+            background: #FFFFFF;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 11px;
+            padding: 0.72rem 0.85rem;
+            text-align: left;
+            cursor: pointer;
+            margin-bottom: 0.55rem;
+            transition: all 0.18s;
+        }
+
+        .exp-choice-btn.active {
+            background: var(--cyan-light);
+            border-color: var(--cyan-main);
+            box-shadow: 0 3px 10px rgba(8, 145, 178, 0.14);
+        }
+
+        .exp-choice-btn strong {
+            display: block;
+            font-size: 0.86rem;
+            color: var(--text-dark);
+        }
+
+        .exp-choice-btn span {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+        }
+
+        .erlenmeyer-stage {
+            background: #0F172A;
+            border-radius: 16px;
+            padding: 1.1rem;
+            color: #F8FAFC;
+            border: 1.5px solid #334155;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* =========================================================================
+           5. TAB 3: CONTOH SOAL & PEMBAHASAN (5 BUTIR)
+           ========================================================================= */
+        .ex-card {
+            background: #FFFFFF;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .ex-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .ex-num {
+            background: var(--indigo-dark);
+            color: #FFFFFF;
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 0.25rem 0.75rem;
+            border-radius: 8px;
+        }
+
+        .ex-topic {
+            background: var(--cyan-light);
+            color: var(--cyan-dark);
+            border: 1px solid var(--cyan-border);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.2rem 0.7rem;
+            border-radius: 8px;
+        }
+
+        .ex-q-text {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            white-space: pre-line;
+        }
+
+        .btn-sol {
+            background: var(--indigo-main);
+            color: #FFFFFF;
+            border: none;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-sol:hover {
+            background: var(--indigo-dark);
+        }
+
+        .ex-sol-box {
+            display: none;
+            margin-top: 1rem;
+            background: var(--indigo-light);
+            border-left: 4px solid var(--indigo-main);
+            border-radius: 0 12px 12px 0;
+            padding: 1rem 1.25rem;
+            font-size: 0.88rem;
+        }
+
+        .ex-sol-box.open {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .sol-step {
+            padding-bottom: 0.55rem;
+            margin-bottom: 0.55rem;
+            border-bottom: 1px solid var(--indigo-border);
+        }
+
+        .sol-step:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .sol-lbl {
+            font-weight: 800;
+            color: var(--indigo-dark);
+            display: inline-block;
+            min-width: 155px;
+        }
+
+        .final-ans-pill {
+            display: inline-block;
+            background: var(--emerald-light);
+            border: 1.5px solid var(--emerald-main);
+            color: var(--emerald-dark);
+            padding: 0.3rem 0.75rem;
+            border-radius: 8px;
+            font-weight: 800;
+        }
+
+        /* =========================================================================
+           6. TAB 4: LATIHAN SOAL (10 BUTIR PILIHAN GANDA)
+           ========================================================================= */
+        .student-bar {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 1rem;
+            align-items: end;
+            background: var(--indigo-light);
+            border: 1px solid var(--indigo-border);
+            padding: 1rem;
+            border-radius: 14px;
+            margin-bottom: 1rem;
+        }
+
+        .field-group label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--indigo-dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .field-group input {
+            width: 100%;
+            padding: 0.55rem 0.85rem;
+            border-radius: 9px;
+            border: 1px solid #A5B4FC;
+            font-size: 0.9rem;
+            background: #FFFFFF;
+        }
+
+        .progress-badge {
+            background: #FFFFFF;
+            border: 1.5px solid var(--indigo-main);
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--indigo-dark);
+            text-align: center;
+        }
+
+        .q-jump-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1.25rem;
+            padding: 0.75rem;
+            background: #F1F5F9;
+            border-radius: 12px;
+            border: 1px solid var(--border-subtle);
+            align-items: center;
+        }
+
+        .q-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            border: 1.5px solid #CBD5E1;
+            background: #FFFFFF;
+            color: #334155;
+            font-weight: 800;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .q-dot.answered {
+            background: var(--indigo-light);
+            border-color: var(--indigo-main);
+            color: var(--indigo-dark);
+        }
+
+        .q-dot.ok {
+            background: var(--emerald-main);
+            border-color: var(--emerald-main);
+            color: #FFFFFF;
+        }
+
+        .q-dot.bad {
+            background: var(--rose-main);
+            border-color: var(--rose-main);
+            color: #FFFFFF;
+        }
+
+        .quiz-card {
+            background: #FFFFFF;
+            border: 1.5px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.15rem;
+            scroll-margin-top: 155px;
+        }
+
+        .quiz-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .quiz-num-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 800;
+            font-size: 0.85rem;
+            color: var(--indigo-dark);
+        }
+
+        .quiz-num-label span {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: var(--indigo-light);
+            border: 1px solid var(--indigo-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quiz-q {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            margin-bottom: 0.9rem;
+            white-space: pre-line;
+        }
+
+        .opts-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .opt-btn {
+            width: 100%;
+            text-align: left;
+            background: #F8FAFC;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 11px;
+            padding: 0.7rem 0.95rem;
+            font-size: 0.88rem;
+            color: #334155;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            transition: all 0.15s ease;
+        }
+
+        .opt-btn:hover:not(:disabled) {
+            background: var(--indigo-light);
+            border-color: #818CF8;
+        }
+
+        .opt-btn.selected {
+            background: var(--indigo-light);
+            border-color: var(--indigo-main);
+            color: var(--indigo-dark);
+            font-weight: 700;
+        }
+
+        .opt-btn.correct {
+            background: var(--emerald-light);
+            border-color: var(--emerald-main);
+            color: var(--emerald-dark);
+            font-weight: 700;
+        }
+
+        .opt-btn.wrong {
+            background: var(--rose-light);
+            border-color: var(--rose-main);
+            color: #881337;
+            font-weight: 700;
+        }
+
+        .opt-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .opt-letter {
+            width: 26px;
+            height: 26px;
+            border-radius: 7px;
+            background: #FFFFFF;
+            border: 1px solid #94A3B8;
+            font-size: 0.78rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .opt-btn.selected .opt-letter {
+            background: var(--indigo-main);
+            color: #FFFFFF;
+            border-color: var(--indigo-main);
+        }
+
+        .opt-btn.correct .opt-letter {
+            background: var(--emerald-main);
+            color: #FFFFFF;
+            border-color: var(--emerald-main);
+        }
+
+        .opt-btn.wrong .opt-letter {
+            background: var(--rose-main);
+            color: #FFFFFF;
+            border-color: var(--rose-main);
+        }
+
+        .quiz-exp {
+            margin-top: 0.9rem;
+            padding: 0.85rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            background: var(--amber-light);
+            border: 1px solid var(--amber-border);
+            color: #78350F;
+        }
+
+        .quiz-exp.is-ok {
+            background: var(--emerald-light);
+            border-color: var(--emerald-border);
+            color: var(--emerald-dark);
+        }
+
+        .result-banner {
+            display: none;
+            background: linear-gradient(125deg, #312E81 0%, var(--indigo-main) 50%, var(--emerald-main) 100%);
+            color: #FFFFFF;
+            border-radius: 18px;
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .result-banner.show {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.25rem;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .score-card {
+            background: #FFFFFF;
+            color: var(--indigo-dark);
+            padding: 1rem 1.75rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .score-card .big-score {
+            font-size: 2.75rem;
+            font-weight: 900;
+            line-height: 1.1;
+            display: block;
+        }
+
+        .quiz-footer-btns {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .btn-submit-eval {
+            background: linear-gradient(90deg, var(--indigo-main), var(--cyan-main));
+            color: #FFFFFF;
+            border: none;
+            padding: 0.85rem 1.5rem;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
+        }
+
+        .btn-submit-eval:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-reset-eval {
+            background: #E2E8F0;
+            color: #1E293B;
+            border: none;
+            padding: 0.85rem 1.25rem;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .warn-banner {
+            display: none;
+            background: #FEF3C7;
+            border: 1px solid #F59E0B;
+            color: #92400E;
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-top: 0.75rem;
+        }
+
+        /* =========================================================================
+           7. FOOTER, RESPONSIF & PRINT STYLESHEET
+           ========================================================================= */
+        footer {
+            background: #FFFFFF;
+            border-top: 1px solid var(--border-subtle);
+            padding: 1.25rem 1rem;
+            text-align: center;
+            font-size: 0.83rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 920px) {
+            .grid-2, .grid-3, .grid-4, .concept-cards-row, .eq-selector-grid, .lavoisier-grid, .mini-sim-stage {
+                grid-template-columns: 1fr;
+            }
+            .nav-tabs { grid-template-columns: repeat(2, 1fr); }
+            .student-bar { grid-template-columns: 1fr; }
+        }
+
+        @media print {
+            header, .nav-tabs, .btn-print, .quiz-footer-btns, .lab-panel, .q-jump-bar, .filter-bar, footer {
+                display: none !important;
+            }
+            .tab-panel {
+                display: block !important;
+            }
+            body {
+                background: #FFFFFF !important;
+            }
+            .card, .quiz-card, .ex-card {
+                box-shadow: none !important;
+                border: 1px solid #94A3B8 !important;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =========================================================================
+         HEADER IDENTITAS MATA PELAJARAN & GURU PENYUSUN
+         ========================================================================= -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="brand-wrap">
+                    <div class="brand-icon" aria-hidden="true">⚗️</div>
+                    <div>
+                        <div class="meta-badges">
+                            <span class="meta-pill">Ilmu Pengetahuan Alam (IPA)</span>
+                            <span class="meta-pill">Kelas IX / Fase D • Kurikulum Merdeka</span>
+                        </div>
+                        <h1 class="header-title">Materi: Reaksi Kimia dan Persamaan Reaksi</h1>
+                        <p class="teacher-credit">Guru Penyusun: <strong>Iin Indriyati</strong></p>
+                    </div>
+                </div>
+                <button class="btn-print" onclick="window.print()" title="Cetak bahan ajar atau simpan sebagai PDF">
+                    🖨️ Cetak / Simpan PDF
+                </button>
+            </div>
+
+            <!-- Navigasi 4 Tab Utama -->
+            <nav class="nav-tabs" role="tablist">
+                <button class="tab-btn active" id="tab-btn-1" onclick="switchTab(1)">
+                    📘 1. Materi &amp; Konsep
+                </button>
+                <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">
+                    🧪 2. Lab Virtual &amp; Penyetaraan
+                </button>
+                <button class="tab-btn" id="tab-btn-3" onclick="switchTab(3)">
+                    💡 3. Contoh Soal &amp; Pembahasan
+                </button>
+                <button class="tab-btn" id="tab-btn-4" onclick="switchTab(4)">
+                    ✍️ 4. Latihan Soal (10 Butir)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         KONTEN UTAMA
+         ========================================================================= -->
+    <main class="container">
+
+        <!-- =====================================================================
+             TAB 1: MATERI & KONSEP
+             ===================================================================== -->
+        <section id="panel-1" class="tab-panel active">
+
+            <!-- 1. Pengertian Reaksi Kimia (Reaktan vs Produk) -->
+            <div class="card">
+                <span class="pill pill-indigo">1. Konsep Dasar Perubahan Kimia</span>
+                <h2>Pengertian Reaksi Kimia (Reaktan vs Produk)</h2>
+                <p style="font-size: 0.91rem;">
+                    <strong>Reaksi kimia</strong> adalah proses perubahan zat-zat asal (<strong>reaktan / pereaksi</strong>) menjadi zat-zat baru (<strong>produk / hasil reaksi</strong>) yang memiliki sifat fisika maupun sifat kimia yang berbeda dari zat asalnya. Dalam penulisan <strong>persamaan reaksi kimia</strong>, reaktan ditempatkan di sebelah kiri, diikuti tanda panah reaksi (<strong>&rarr;</strong>, dibaca <em>"bereaksi menghasilkan"</em>), dan produk di sebelah kanan.
+                </p>
+
+                <div class="eq-anatomy-box">
+                    <div class="eq-main-line">
+                        <span class="eq-part-reaktan">Reaktan (Pereaksi)</span>
+                        <span class="eq-part-arrow">&rarr;</span>
+                        <span class="eq-part-produk">Produk (Hasil Reaksi)</span>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; font-size: 0.82rem; color: #CBD5E1;">
+                        <span>🔹 <strong>Wujud zat:</strong> <code>(s)</code> padat, <code>(l)</code> cair, <code>(g)</code> gas, <code>(aq)</code> larutan dalam air</span>
+                        <span>🔹 <strong>Angka di depan rumus:</strong> Koefisien reaksi (jumlah molekul/mol)</span>
+                        <span>🔹 <strong>Angka kecil di bawah (subskrip):</strong> Indeks atom (jumlah atom dalam 1 molekul)</span>
+                    </div>
+                </div>
+
+                <p style="font-size: 0.86rem; font-weight: 700; color: var(--indigo-dark); margin-top: 0.75rem;">
+                    👆 Klik salah satu contoh reaksi kimia sehari-hari di bawah ini untuk membedah reaktan dan produknya:
+                </p>
+
+                <div class="concept-cards-row">
+                    <button class="concept-btn active" id="ex-chem-0" onclick="selectChemConcept(0)">
+                        <strong>🔥 1. Pembakaran Gas Metana (LPG)</strong>
+                        <p style="font-size: 0.79rem; color: var(--text-muted); margin-top: 0.2rem;">Terjadi saat menyalakan kompor gas di dapur.</p>
+                    </button>
+                    <button class="concept-btn" id="ex-chem-1" onclick="selectChemConcept(1)">
+                        <strong>🌿 2. Fotosintesis Tumbuhan Hijau</strong>
+                        <p style="font-size: 0.79rem; color: var(--text-muted); margin-top: 0.2rem;">Reaksi pembentukan glukosa dengan bantuan cahaya matahari.</p>
+                    </button>
+                    <button class="concept-btn" id="ex-chem-2" onclick="selectChemConcept(2)">
+                        <strong>⛓️ 3. Perkaratan Besi (Korosi)</strong>
+                        <p style="font-size: 0.79rem; color: var(--text-muted); margin-top: 0.2rem;">Pagar besi bereaksi dengan oksigen dan uap air.</p>
+                    </button>
+                </div>
+
+                <div id="chem-concept-detail" class="callout-indigo" style="margin-top: 0.85rem; font-size: 0.88rem;">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+
+            <!-- 2. Empat Ciri Terjadinya Reaksi Kimia + Simulasi Visual Mini -->
+            <div class="card">
+                <span class="pill pill-cyan">2. Gejala Makroskopis Reaksi Kimia</span>
+                <h2>Empat Ciri Terjadinya Reaksi Kimia</h2>
+                <p style="font-size: 0.89rem; margin-bottom: 0.85rem;">
+                    Terjadinya suatu reaksi kimia dapat diamati melalui empat gejala utama. <strong>Klik masing-masing kartu ciri reaksi</strong> di bawah ini untuk menjalankan simulasi visual mininya:
+                </p>
+
+                <div class="grid-4">
+                    <button class="ciri-btn active" id="ciri-btn-0" onclick="selectCiriReaksi(0)">
+                        <strong>🎨 1. Perubahan Warna</strong>
+                        <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.2rem;">Terbentuk zat baru dengan spektrum serapan warna berbeda.</p>
+                    </button>
+                    <button class="ciri-btn" id="ciri-btn-1" onclick="selectCiriReaksi(1)">
+                        <strong>沉淀 2. Terbentuknya Endapan</strong>
+                        <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.2rem;">Zat padat tak larut (presipitat) mengendap di dasar tabung.</p>
+                    </button>
+                    <button class="ciri-btn" id="ciri-btn-2" onclick="selectCiriReaksi(2)">
+                        <strong>🫧 3. Terbentuknya Gas</strong>
+                        <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.2rem;">Muncul gelembung-gelembung gas dari dalam campuran.</p>
+                    </button>
+                    <button class="ciri-btn" id="ciri-btn-3" onclick="selectCiriReaksi(3)">
+                        <strong>🌡️ 4. Perubahan Suhu</strong>
+                        <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.2rem;">Reaksi <strong>Eksoterm</strong> (suhu naik) vs <strong>Endoterm</strong> (suhu turun).</p>
+                    </button>
+                </div>
+
+                <div class="mini-sim-stage" id="ciri-mini-stage">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+
+            <!-- 3. Jenis-Jenis Reaksi Kimia (Dengan Filter Kategori) -->
+            <div class="card">
+                <span class="pill pill-indigo">3. Klasifikasi Reaksi Kimia</span>
+                <h2>Lima Jenis Utama Reaksi Kimia</h2>
+                <p style="font-size: 0.89rem;">
+                    Berdasarkan pola penataan ulang atom-atom antara reaktan dan produk, reaksi kimia dikelompokkan menjadi lima jenis utama:
+                </p>
+
+                <div class="filter-bar">
+                    <button class="filter-btn active" onclick="filterRxTypes('all', this)">Semua Jenis (5)</button>
+                    <button class="filter-btn" onclick="filterRxTypes('sintesis', this)">🔗 Sintesis</button>
+                    <button class="filter-btn" onclick="filterRxTypes('dekomposisi', this)">💥 Dekomposisi</button>
+                    <button class="filter-btn" onclick="filterRxTypes('tunggal', this)">🔄 Penggantian Tunggal</button>
+                    <button class="filter-btn" onclick="filterRxTypes('ganda', this)">🔀 Penggantian Ganda</button>
+                    <button class="filter-btn" onclick="filterRxTypes('pembakaran', this)">🔥 Pembakaran</button>
+                </div>
+
+                <div class="grid-3" id="rx-types-grid">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+
+            <!-- 4. Hukum Kekekalan Massa (Lavoisier) & Aturan Penyetaraan Persamaan Reaksi -->
+            <div class="card">
+                <span class="pill pill-emerald">4. Hukum Dasar Kimia &amp; Stoikiometri</span>
+                <h2>Hukum Kekekalan Massa (Lavoisier) dan Aturan Penyetaraan Reaksi</h2>
+
+                <div class="grid-2" style="margin-top: 0.65rem;">
+                    <div class="callout-emerald">
+                        <h3>⚖️ Hukum Kekekalan Massa (Antoine Lavoisier)</h3>
+                        <p style="font-size: 0.87rem; margin-top: 0.3rem;">
+                            <em>"Dalam sistem tertutup, massa total zat-zat sebelum reaksi sama dengan massa total zat-zat sesudah reaksi."</em>
+                        </p>
+                        <div class="rx-formula-pill" style="border-color: var(--emerald-main); color: var(--emerald-dark);">
+                            Massa Total Reaktan = Massa Total Produk
+                        </div>
+                        <p style="font-size: 0.83rem;">
+                            <strong>Mengapa demikian?</strong> Pada reaksi kimia tidak ada atom yang diciptakan atau dimusnahkan; atom-atom hanya mengalami penataan ulang ikatan menjadi molekul baru sehingga jumlah tiap jenis atom di kiri dan kanan panah harus sama.
+                        </p>
+                    </div>
+
+                    <div class="callout-amber">
+                        <h3>📏 Aturan Emas Penyetaraan Persamaan Reaksi</h3>
+                        <ol style="font-size: 0.85rem; padding-left: 1.2rem; margin-top: 0.35rem;">
+                            <li style="margin-bottom: 0.35rem;"><strong>HANYA boleh mengubah angka KOEFISIEN</strong> (angka besar di depan rumus kimia), <strong>DILARANG KERAS mengubah angka INDEKS</strong> (subskrip kecil) karena akan mengubah identitas zat!</li>
+                            <li style="margin-bottom: 0.35rem;">Setarakan atom logam/unsur utama terlebih dahulu, kemudian unsur nonlogam selain H dan O.</li>
+                            <li>Setarakan atom <strong>Hidrogen (H)</strong> dan terakhir atom <strong>Oksigen (O)</strong>, lalu pastikan semua koefisien berupa bilangan bulat paling sederhana.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             TAB 2: LAB VIRTUAL & PENYETARAAN REAKSI
+             ===================================================================== -->
+        <section id="panel-2" class="tab-panel">
+
+            <!-- SIMULASI 1: SIMULATOR PENYETARAAN PERSAMAAN REAKSI -->
+            <div class="lab-panel">
+                <span class="pill pill-indigo">Simulasi Laboratorium 1</span>
+                <h2>Simulator Penyetaraan Persamaan Reaksi Kimia</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted);">
+                    Pilih salah satu dari 6 persamaan reaksi di bawah ini, lalu atur tombol <strong>(&minus;)</strong> dan <strong>(+)</strong> pada koefisien setiap zat hingga jumlah atom di sisi <strong>Reaktan (Kiri)</strong> sama persis dengan sisi <strong>Produk (Kanan)</strong>!
+                </p>
+
+                <!-- 6 Pilihan Persamaan Reaksi Klasik SMP -->
+                <div class="eq-selector-grid" id="eq-selector-grid">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <!-- Panggung Interaktif Penyetaraan -->
+                <div class="balancer-stage">
+                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                        <span style="font-size: 0.82rem; font-weight: 800; color: #A5B4FC;" id="bal-rx-name">1. Pembentukan Air (Sintesis)</span>
+                        <span style="font-size: 0.76rem; color: #CBD5E1;">Atur koefisien bulat paling sederhana!</span>
+                    </div>
+
+                    <div class="balancer-equation-row" id="balancer-eq-row">
+                        <!-- Diisi otomatis via JS -->
+                    </div>
+
+                    <div style="font-size: 0.8rem; font-weight: 800; color: #94A3B8; margin-bottom: 0.55rem;">
+                        ⚖️ PENGHITUNG JUMLAH ATOM OTOMATIS (REAKTAN KIRI vs PRODUK KANAN):
+                    </div>
+
+                    <div class="atom-tally-grid" id="atom-tally-grid">
+                        <!-- Diisi otomatis via JS -->
+                    </div>
+
+                    <div class="balancer-actions">
+                        <div style="display: flex; gap: 0.55rem; flex-wrap: wrap;">
+                            <button class="btn-action-lab btn-check-bal" onclick="checkEquationBalance()">✅ Periksa Keseimbangan</button>
+                            <button class="btn-action-lab btn-reset-bal" onclick="resetBalancerCoefs()">🔄 Reset Koefisien (1)</button>
+                        </div>
+                        <span style="font-size: 0.78rem; color: #94A3B8;">Jumlah Atom = Koefisien &times; Indeks</span>
+                    </div>
+
+                    <div class="bal-feedback" id="bal-feedback"></div>
+                </div>
+            </div>
+
+            <!-- SIMULASI 2: EKSPERIMEN VIRTUAL CIRI REAKSI & HUKUM LAVOISIER -->
+            <div class="lab-panel" style="background: linear-gradient(135deg, #ECFEFF 0%, #FFFFFF 55%, #ECFDF5 100%); border-color: var(--cyan-border);">
+                <span class="pill pill-cyan">Simulasi Laboratorium 2</span>
+                <h2>Eksperimen Virtual Ciri Reaksi &amp; Pembuktian Hukum Lavoisier</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1rem;">
+                    Pilih pasangan pereaksi di dalam tabung Erlenmeyer tertutup di atas neraca digital, lalu tekan <strong>"Campurkan Pereaksi"</strong> untuk mengamati gejala reaksi kimia dan massa sebelum vs sesudah reaksi!
+                </p>
+
+                <div class="lavoisier-grid">
+                    <div>
+                        <div id="lavoisier-choices">
+                            <!-- Diisi otomatis via JS -->
+                        </div>
+                        <div style="display: flex; gap: 0.6rem; margin-top: 0.75rem; flex-wrap: wrap;">
+                            <button class="btn-action-lab btn-mix-chem" id="btn-mix-lav" onclick="runLavoisierMix()">🧪 Campurkan Pereaksi</button>
+                            <button class="btn-action-lab btn-reset-bal" onclick="resetLavoisierExp()">🔄 Ulangi Percobaan</button>
+                        </div>
+                    </div>
+
+                    <div class="erlenmeyer-stage">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span style="font-size: 0.8rem; font-weight: 800; color: #67E8F9;" id="lav-exp-title">Percobaan 1: Pb(NO₃)₂ + KI</span>
+                            <span style="font-size: 0.75rem; background: rgba(16, 185, 129, 0.2); color: #6EE7B7; padding: 0.18rem 0.6rem; border-radius: 6px; font-weight: 800;">Sistem Tertutup</span>
+                        </div>
+
+                        <svg id="lavoisier-svg" viewBox="0 0 420 220" width="100%" height="210">
+                            <!-- Diisi otomatis via JS -->
+                        </svg>
+
+                        <div style="background: rgba(255, 255, 255, 0.08); border-radius: 11px; padding: 0.8rem; font-size: 0.82rem; margin-top: 0.45rem;" id="lav-obs-box">
+                            <!-- Diisi otomatis via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             TAB 3: CONTOH SOAL & PEMBAHASAN (5 BUTIR)
+             ===================================================================== -->
+        <section id="panel-3" class="tab-panel">
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem;">
+                    <div>
+                        <span class="pill pill-indigo">Panduan Penyelesaian Bertahap</span>
+                        <h2>Contoh Soal &amp; Pembahasan Lengkap (5 Butir Soal)</h2>
+                        <p style="font-size: 0.88rem; color: var(--text-muted);">
+                            Klik tombol <strong>"Lihat Pembahasan Langkah demi Langkah"</strong> pada setiap soal untuk mempelajari cara penyelesaiannya.
+                        </p>
+                    </div>
+                    <button class="btn-sol" id="btn-toggle-all" onclick="toggleAllExamples()">Tampilkan Semua</button>
+                </div>
+
+                <div id="examples-container">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 4: LATIHAN SOAL (10 BUTIR PILIHAN GANDA)
+             ===================================================================== -->
+        <section id="panel-4" class="tab-panel">
+            <div class="card">
+                <span class="pill pill-emerald">Evaluasi Mandiri Siswa</span>
+                <h2>Latihan Soal Interaktif — Reaksi Kimia &amp; Persamaan Reaksi (10 Butir)</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1rem;">
+                    Lengkapi Nama Siswa dan Kelas (opsional), pilih jawaban A, B, C, atau D untuk semua soal, lalu klik <strong>"Periksa Jawaban &amp; Hitung Nilai"</strong>.
+                </p>
+
+                <!-- Identitas Siswa -->
+                <div class="student-bar">
+                    <div class="field-group">
+                        <label for="siswa-nama">Nama Siswa (Opsional):</label>
+                        <input type="text" id="siswa-nama" placeholder="Ketik nama lengkapmu...">
+                    </div>
+                    <div class="field-group">
+                        <label for="siswa-kelas">Kelas (Opsional):</label>
+                        <input type="text" id="siswa-kelas" placeholder="Contoh: IX-A">
+                    </div>
+                    <div class="progress-badge">
+                        Progres: <span id="quiz-progress-lbl">0 / 10</span>
+                    </div>
+                </div>
+
+                <!-- Navigasi Nomor Soal -->
+                <div class="q-jump-bar" id="q-jump-bar">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <!-- Banner Hasil Skor -->
+                <div class="result-banner" id="result-banner">
+                    <div>
+                        <span class="meta-pill">Hasil Evaluasi IPA • Guru Penyusun: Iin Indriyati</span>
+                        <h2 style="color: #FFFFFF; margin-top: 0.35rem;" id="result-predikat">Sangat Baik!</h2>
+                        <p style="font-size: 0.9rem; color: #E0E7FF;" id="result-student">Siswa: -</p>
+                        <p style="font-size: 0.86rem; color: #FEF08A; margin-top: 0.3rem;" id="result-stats">
+                            Jawaban Benar: 0 | Jawaban Salah: 0
+                        </p>
+                    </div>
+                    <div class="score-card">
+                        <span style="font-size: 0.72rem; font-weight: 800; color: #64748B; text-transform: uppercase;">Skor Akhir</span>
+                        <span class="big-score" id="result-score">100</span>
+                        <span style="font-size: 0.75rem; font-weight: 700; color: #475569;">Skala 0 &ndash; 100</span>
+                    </div>
+                </div>
+
+                <!-- Daftar 10 Soal -->
+                <div id="quiz-list-container">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <div class="warn-banner" id="quiz-warn"></div>
+
+                <!-- Tombol Evaluasi & Reset -->
+                <div class="quiz-footer-btns">
+                    <button class="btn-reset-eval" onclick="resetQuiz()">🔄 Ulangi Latihan</button>
+                    <button class="btn-submit-eval" id="btn-submit-eval" onclick="gradeQuiz()">🎯 Periksa Jawaban &amp; Hitung Nilai</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================================================
+         FOOTER RESMI
+         ========================================================================= -->
+    <footer>
+        <div class="container">
+            <p><strong>Ilmu Pengetahuan Alam (IPA) Kelas IX / Fase D — Reaksi Kimia dan Persamaan Reaksi</strong> • Guru Penyusun: <strong>Iin Indriyati</strong></p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         JAVASCRIPT LOGIKA INTERAKTIF, PENYETARAAN OTOMATIS & EVALUASI
+         ========================================================================= -->
+    <script>
+        // =========================================================================
+        // 1. NAVIGASI TAB UTAMA
+        // =========================================================================
+        function switchTab(idx) {
+            for (let i = 1; i <= 4; i++) {
+                document.getElementById(`panel-${i}`).classList.remove('active');
+                document.getElementById(`tab-btn-${i}`).classList.remove('active');
+            }
+            document.getElementById(`panel-${idx}`).classList.add('active');
+            document.getElementById(`tab-btn-${idx}`).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // =========================================================================
+        // 2. TAB 1: KARTU KONSEP REAKTAN VS PRODUK & 4 CIRI REAKSI MINI-SIM
+        // =========================================================================
+        const chemConceptExamples = [
+            {
+                title: "🔥 Pembakaran Gas Metana (Kompor Gas LPG)",
+                eq: "CH<sub>4(g)</sub> + 2 O<sub>2(g)</sub> &rarr; CO<sub>2(g)</sub> + 2 H<sub>2</sub>O<sub>(g)</sub>",
+                reaktan: "Gas metana (CH<sub>4</sub>) dan gas oksigen (O<sub>2</sub>) dari udara.",
+                produk: "Gas karbon dioksida (CO<sub>2</sub>) dan uap air (H<sub>2</sub>O) disertai pelepasan energi panas (api)."
+            },
+            {
+                title: "🌿 Fotosintesis pada Daun Tumbuhan Hijau",
+                eq: "6 CO<sub>2(g)</sub> + 6 H<sub>2</sub>O<sub>(l)</sub> &rarr; C<sub>6</sub>H<sub>12</sub>O<sub>6(aq)</sub> + 6 O<sub>2(g)</sub>",
+                reaktan: "Gas karbon dioksida (CO<sub>2</sub>) dari udara dan air (H<sub>2</sub>O) dari dalam tanah.",
+                produk: "Glukosa (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) sebagai cadangan makanan dan gas oksigen (O<sub>2</sub>) yang dilepas ke udara."
+            },
+            {
+                title: "⛓️ Perkaratan Logam Besi (Korosi)",
+                eq: "4 Fe<sub>(s)</sub> + 3 O<sub>2(g)</sub> + x H<sub>2</sub>O<sub>(l)</sub> &rarr; 2 Fe<sub>2</sub>O<sub>3</sub>&middot;xH<sub>2</sub>O<sub>(s)</sub>",
+                reaktan: "Logam besi (Fe), gas oksigen (O<sub>2</sub>), dan uap air/kelembapan udara (H<sub>2</sub>O).",
+                produk: "Karat besi (besi(III) oksida terhidrat) berwarna cokelat kemerahan yang rapuh."
+            }
+        ];
+
+        function selectChemConcept(idx) {
+            for (let i = 0; i < 3; i++) {
+                document.getElementById(`ex-chem-${i}`).classList.toggle('active', i === idx);
+            }
+            const item = chemConceptExamples[idx];
+            document.getElementById('chem-concept-detail').innerHTML = `
+                <strong>${item.title}</strong>
+                <div style="background:#FFFFFF; border:1px solid var(--indigo-border); border-radius:9px; padding:0.55rem; margin:0.5rem 0; font-size:1.05rem; font-weight:800; text-align:center; color:var(--indigo-dark);">
+                    ${item.eq}
+                </div>
+                <div>• <strong>Reaktan (Pereaksi):</strong> ${item.reaktan}</div>
+                <div>• <strong>Produk (Hasil Reaksi):</strong> ${item.produk}</div>
+            `;
+        }
+
+        const ciriMiniSims = [
+            {
+                title: "🎨 1. Perubahan Warna",
+                desc: "Ketika larutan kalium permanganat (KMnO<sub>4</sub>) berwarna ungu pekat direaksikan dengan asam oksalat, warna ungu memudar menjadi bening karena terbentuk ion Mn<sup>2+</sup> yang tidak berwarna. Contoh sehari-hari: buah apel yang dikupas berubah kecokelatan (reaksi oksidasi enzimatis).",
+                svg: `
+                    <svg viewBox="0 0 220 125" width="100%" height="120">
+                        <rect x="30" y="38" width="44" height="65" rx="6" fill="#7E22CE" stroke="#CBD5E1" stroke-width="2" />
+                        <text x="52" y="116" text-anchor="middle" fill="#E9D5FF" font-size="10">Sebelum (Ungu)</text>
+                        <text x="110" y="75" text-anchor="middle" fill="#FEF08A" font-size="22" font-weight="bold">&rarr;</text>
+                        <rect x="146" y="38" width="44" height="65" rx="6" fill="#38BDF8" fill-opacity="0.3" stroke="#CBD5E1" stroke-width="2" />
+                        <text x="168" y="116" text-anchor="middle" fill="#BAE6FD" font-size="10">Sesudah (Bening)</text>
+                    </svg>
+                `
+            },
+            {
+                title: "沉淀 2. Terbentuknya Endapan (Presipitat)",
+                desc: "Pencampuran dua larutan jernih dapat menghasilkan zat padat baru yang tidak larut dalam air sehingga turun mengendap. Contoh: larutan timbal(II) nitrat Pb(NO<sub>3</sub>)<sub>2</sub> dicampur larutan kalium iodida KI menghasilkan endapan kuning cerah timbal(II) iodida (PbI<sub>2</sub>).",
+                svg: `
+                    <svg viewBox="0 0 220 125" width="100%" height="120">
+                        <rect x="75" y="22" width="70" height="82" rx="8" fill="#0284C7" fill-opacity="0.28" stroke="#CBD5E1" stroke-width="2.5" />
+                        <path d="M 77 86 Q 110 80 143 86 L 143 102 L 77 102 Z" fill="#FACC15" />
+                        <text x="110" y="97" text-anchor="middle" fill="#0F172A" font-size="9" font-weight="bold">Endapan PbI₂</text>
+                        <text x="110" y="118" text-anchor="middle" fill="#FEF08A" font-size="10">Padatan Kuning Mengendap</text>
+                    </svg>
+                `
+            },
+            {
+                title: "🫧 3. Terbentuknya Gas",
+                desc: "Banyak reaksi kimia menghasilkan produk berwujud gas yang terlihat sebagai gelembung-gelembung naik ke permukaan. Contoh: mencampurkan soda kue (NaHCO<sub>3</sub>) dengan asam cuka (CH<sub>3</sub>COOH) menghasilkan gelembung gas karbon dioksida (CO<sub>2</sub>).",
+                svg: `
+                    <svg viewBox="0 0 220 125" width="100%" height="120">
+                        <rect x="75" y="24" width="70" height="80" rx="8" fill="#0891B2" fill-opacity="0.4" stroke="#CBD5E1" stroke-width="2.5" />
+                        <circle cx="95" cy="85" r="4" fill="#FFFFFF" />
+                        <circle cx="115" cy="72" r="5.5" fill="#FFFFFF" />
+                        <circle cx="104" cy="54" r="4.5" fill="#FFFFFF" />
+                        <circle cx="124" cy="44" r="6" fill="#FFFFFF" />
+                        <circle cx="108" cy="14" r="5" fill="#7DD3FC" />
+                        <text x="110" y="118" text-anchor="middle" fill="#7DD3FC" font-size="10">Gelembung Gas CO₂ / H₂</text>
+                    </svg>
+                `
+            },
+            {
+                title: "🌡️ 4. Perubahan Suhu (Eksoterm vs Endoterm)",
+                desc: "<strong>Reaksi Eksoterm:</strong> Sistem melepaskan kalor ke lingkungan sehingga suhu lingkungan naik/terasa hangat (contoh: pembakaran kayu, pelarutan kapur tohor dalam air).<br><strong>Reaksi Endoterm:</strong> Sistem menyerap kalor dari lingkungan sehingga suhu lingkungan turun/terasa dingin (contoh: fotosintesis, reaksi urea dilarutkan dalam air).",
+                svg: `
+                    <svg viewBox="0 0 220 125" width="100%" height="120">
+                        <rect x="52" y="18" width="16" height="72" rx="8" fill="#1E293B" stroke="#CBD5E1" stroke-width="2" />
+                        <rect x="56" y="28" width="8" height="60" rx="4" fill="#EF4444" />
+                        <circle cx="60" cy="92" r="11" fill="#EF4444" />
+                        <text x="60" y="117" text-anchor="middle" fill="#FCA5A5" font-size="9" font-weight="bold">Eksoterm (Naik)</text>
+
+                        <rect x="150" y="18" width="16" height="72" rx="8" fill="#1E293B" stroke="#CBD5E1" stroke-width="2" />
+                        <rect x="154" y="64" width="8" height="24" rx="4" fill="#38BDF8" />
+                        <circle cx="158" cy="92" r="11" fill="#38BDF8" />
+                        <text x="158" y="117" text-anchor="middle" fill="#7DD3FC" font-size="9" font-weight="bold">Endoterm (Turun)</text>
+                    </svg>
+                `
+            }
+        ];
+
+        function selectCiriReaksi(idx) {
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`ciri-btn-${i}`).classList.toggle('active', i === idx);
+            }
+            const item = ciriMiniSims[idx];
+            document.getElementById('ciri-mini-stage').innerHTML = `
+                <div>${item.svg}</div>
+                <div>
+                    <h3 style="color: #67E8F9; margin-bottom: 0.35rem;">${item.title}</h3>
+                    <p style="font-size: 0.86rem; color: #E2E8F0;">${item.desc}</p>
+                </div>
+            `;
+        }
+
+        const rxTypesData = [
+            {
+                cat: "sintesis",
+                name: "1. Reaksi Sintesis (Penggabungan)",
+                pattern: "A + B &rarr; AB",
+                desc: "Dua atau lebih zat sederhana bergabung membentuk satu senyawa baru yang lebih kompleks.",
+                example: "2 H<sub>2(g)</sub> + O<sub>2(g)</sub> &rarr; 2 H<sub>2</sub>O<sub>(l)</sub>"
+            },
+            {
+                cat: "dekomposisi",
+                name: "2. Reaksi Dekomposisi (Penguraian)",
+                pattern: "AB &rarr; A + B",
+                desc: "Satu senyawa tunggal terurai menjadi dua atau lebih zat yang lebih sederhana (biasanya akibat pemanasan atau arus listrik).",
+                example: "CaCO<sub>3(s)</sub> &rarr; CaO<sub>(s)</sub> + CO<sub>2(g)</sub>"
+            },
+            {
+                cat: "tunggal",
+                name: "3. Reaksi Penggantian Tunggal",
+                pattern: "A + BC &rarr; AC + B",
+                desc: "Satu unsur yang lebih reaktif menggantikan kedudukan unsur lain di dalam suatu senyawa.",
+                example: "Mg<sub>(s)</sub> + 2 HCl<sub>(aq)</sub> &rarr; MgCl<sub>2(aq)</sub> + H<sub>2(g)</sub>"
+            },
+            {
+                cat: "ganda",
+                name: "4. Reaksi Penggantian Ganda",
+                pattern: "AB + CD &rarr; AD + CB",
+                desc: "Dua senyawa saling bertukar pasangan ion membentuk dua senyawa baru (contoh: reaksi penetralan dan reaksi pengendapan).",
+                example: "AgNO<sub>3(aq)</sub> + NaCl<sub>(aq)</sub> &rarr; AgCl<sub>(s)</sub> + NaNO<sub>3(aq)</sub>"
+            },
+            {
+                cat: "pembakaran",
+                name: "5. Reaksi Pembakaran (Oksidasi Cepat)",
+                pattern: "Zat + O<sub>2</sub> &rarr; Oksida + Kalor",
+                desc: "Reaksi zat (terutama senyawa hidrokarbon) dengan gas oksigen (O<sub>2</sub>) yang menghasilkan panas dan cahaya.",
+                example: "C<sub>3</sub>H<sub>8(g)</sub> + 5 O<sub>2(g)</sub> &rarr; 3 CO<sub>2(g)</sub> + 4 H<sub>2</sub>O<sub>(g)</sub>"
+            }
+        ];
+
+        function filterRxTypes(cat, btnEl) {
+            if (btnEl) {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btnEl.classList.add('active');
+            }
+            const grid = document.getElementById('rx-types-grid');
+            const list = cat === 'all' ? rxTypesData : rxTypesData.filter(item => item.cat === cat);
+
+            grid.innerHTML = list.map(item => `
+                <div class="rx-type-card">
+                    <span class="pill pill-indigo" style="font-size: 0.68rem;">Pola: ${item.pattern}</span>
+                    <h3>${item.name}</h3>
+                    <p style="font-size: 0.82rem; color: var(--text-body); margin-top: 0.25rem;">${item.desc}</p>
+                    <div class="rx-formula-pill">${item.example}</div>
+                </div>
+            `).join('');
+        }
+
+        // =========================================================================
+        // 3. TAB 2 - SIMULASI 1: SIMULATOR PENYETARAAN PERSAMAAN REAKSI
+        // =========================================================================
+        const equationsBank = [
+            {
+                title: "1. Pembentukan Air (Sintesis)",
+                reactants: [
+                    { html: "H<sub>2</sub>", atoms: { H: 2 } },
+                    { html: "O<sub>2</sub>", atoms: { O: 2 } }
+                ],
+                products: [
+                    { html: "H<sub>2</sub>O", atoms: { H: 2, O: 1 } }
+                ],
+                solutionCoefs: [2, 1, 2]
+            },
+            {
+                title: "2. Sintesis Gas Amonia (Haber-Bosch)",
+                reactants: [
+                    { html: "N<sub>2</sub>", atoms: { N: 2 } },
+                    { html: "H<sub>2</sub>", atoms: { H: 2 } }
+                ],
+                products: [
+                    { html: "NH<sub>3</sub>", atoms: { N: 1, H: 3 } }
+                ],
+                solutionCoefs: [1, 3, 2]
+            },
+            {
+                title: "3. Pembakaran Gas Metana (LPG)",
+                reactants: [
+                    { html: "CH<sub>4</sub>", atoms: { C: 1, H: 4 } },
+                    { html: "O<sub>2</sub>", atoms: { O: 2 } }
+                ],
+                products: [
+                    { html: "CO<sub>2</sub>", atoms: { C: 1, O: 2 } },
+                    { html: "H<sub>2</sub>O", atoms: { H: 2, O: 1 } }
+                ],
+                solutionCoefs: [1, 2, 1, 2]
+            },
+            {
+                title: "4. Perkaratan / Oksidasi Besi",
+                reactants: [
+                    { html: "Fe", atoms: { Fe: 1 } },
+                    { html: "O<sub>2</sub>", atoms: { O: 2 } }
+                ],
+                products: [
+                    { html: "Fe<sub>2</sub>O<sub>3</sub>", atoms: { Fe: 2, O: 3 } }
+                ],
+                solutionCoefs: [4, 3, 2]
+            },
+            {
+                title: "5. Logam Magnesium + Asam Klorida",
+                reactants: [
+                    { html: "Mg", atoms: { Mg: 1 } },
+                    { html: "HCl", atoms: { H: 1, Cl: 1 } }
+                ],
+                products: [
+                    { html: "MgCl<sub>2</sub>", atoms: { Mg: 1, Cl: 2 } },
+                    { html: "H<sub>2</sub>", atoms: { H: 2 } }
+                ],
+                solutionCoefs: [1, 2, 1, 1]
+            },
+            {
+                title: "6. Batu Kapur + Asam Klorida",
+                reactants: [
+                    { html: "CaCO<sub>3</sub>", atoms: { Ca: 1, C: 1, O: 3 } },
+                    { html: "HCl", atoms: { H: 1, Cl: 1 } }
+                ],
+                products: [
+                    { html: "CaCl<sub>2</sub>", atoms: { Ca: 1, Cl: 2 } },
+                    { html: "H<sub>2</sub>O", atoms: { H: 2, O: 1 } },
+                    { html: "CO<sub>2</sub>", atoms: { C: 1, O: 2 } }
+                ],
+                solutionCoefs: [1, 2, 1, 1, 1]
+            }
+        ];
+
+        let activeEqIdx = 0;
+        let currentCoefs = [];
+
+        function renderEquationSelectors() {
+            const grid = document.getElementById('eq-selector-grid');
+            grid.innerHTML = equationsBank.map((eq, idx) => {
+                const rStr = eq.reactants.map(r => r.html).join(' + ');
+                const pStr = eq.products.map(p => p.html).join(' + ');
+                return `
+                    <button class="eq-sel-btn ${idx === 0 ? 'active' : ''}" id="eq-sel-${idx}" onclick="selectEquation(${idx})">
+                        <strong>${eq.title}</strong>
+                        <span>${rStr} &rarr; ${pStr}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectEquation(idx) {
+            activeEqIdx = idx;
+            document.querySelectorAll('.eq-sel-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+            const eq = equationsBank[idx];
+            const totalSpecies = eq.reactants.length + eq.products.length;
+            currentCoefs = new Array(totalSpecies).fill(1);
+            document.getElementById('bal-feedback').style.display = 'none';
+            renderBalancerStage();
+        }
+
+        function resetBalancerCoefs() {
+            currentCoefs = currentCoefs.map(() => 1);
+            document.getElementById('bal-feedback').style.display = 'none';
+            renderBalancerStage();
+        }
+
+        function changeCoef(speciesIdx, delta) {
+            const nextVal = currentCoefs[speciesIdx] + delta;
+            if (nextVal < 1 || nextVal > 12) return;
+            currentCoefs[speciesIdx] = nextVal;
+            document.getElementById('bal-feedback').style.display = 'none';
+            renderBalancerStage();
+        }
+
+        function renderBalancerStage() {
+            const eq = equationsBank[activeEqIdx];
+            document.getElementById('bal-rx-name').textContent = eq.title;
+
+            let spIndex = 0;
+            const rHtml = eq.reactants.map((sp, i) => {
+                const idx = spIndex++;
+                const plus = i > 0 ? `<span class="op-symbol">+</span>` : '';
+                return `
+                    ${plus}
+                    <div class="species-box reaktan">
+                        <div class="coef-ctrl">
+                            <button class="coef-btn" onclick="changeCoef(${idx}, -1)" aria-label="Kurangi koefisien">&minus;</button>
+                            <span class="coef-val">${currentCoefs[idx]}</span>
+                            <button class="coef-btn" onclick="changeCoef(${idx}, 1)" aria-label="Tambah koefisien">+</button>
+                        </div>
+                        <span class="chem-formula-txt">${sp.html}</span>
+                    </div>
+                `;
+            }).join('');
+
+            const pHtml = eq.products.map((sp, i) => {
+                const idx = spIndex++;
+                const plus = i > 0 ? `<span class="op-symbol">+</span>` : '';
+                return `
+                    ${plus}
+                    <div class="species-box produk">
+                        <div class="coef-ctrl">
+                            <button class="coef-btn" onclick="changeCoef(${idx}, -1)" aria-label="Kurangi koefisien">&minus;</button>
+                            <span class="coef-val">${currentCoefs[idx]}</span>
+                            <button class="coef-btn" onclick="changeCoef(${idx}, 1)" aria-label="Tambah koefisien">+</button>
+                        </div>
+                        <span class="chem-formula-txt">${sp.html}</span>
+                    </div>
+                `;
+            }).join('');
+
+            document.getElementById('balancer-eq-row').innerHTML = `${rHtml} <span class="op-arrow">&rarr;</span> ${pHtml}`;
+
+            // Hitung atom di kiri (Reaktan) dan kanan (Produk)
+            const leftAtoms = {};
+            const rightAtoms = {};
+            const allElements = new Set();
+
+            eq.reactants.forEach((sp, i) => {
+                const c = currentCoefs[i];
+                Object.entries(sp.atoms).forEach(([el, cnt]) => {
+                    allElements.add(el);
+                    leftAtoms[el] = (leftAtoms[el] || 0) + c * cnt;
+                });
+            });
+
+            const offset = eq.reactants.length;
+            eq.products.forEach((sp, i) => {
+                const c = currentCoefs[offset + i];
+                Object.entries(sp.atoms).forEach(([el, cnt]) => {
+                    allElements.add(el);
+                    rightAtoms[el] = (rightAtoms[el] || 0) + c * cnt;
+                });
+            });
+
+            const tallyGrid = document.getElementById('atom-tally-grid');
+            tallyGrid.innerHTML = Array.from(allElements).map(el => {
+                const lVal = leftAtoms[el] || 0;
+                const rVal = rightAtoms[el] || 0;
+                const isEqual = lVal === rVal;
+                const maxScale = Math.max(12, lVal, rVal);
+                const lPct = (lVal / maxScale) * 100;
+                const rPct = (rVal / maxScale) * 100;
+
+                return `
+                    <div class="atom-card ${isEqual ? 'balanced' : 'unbalanced'}">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <strong style="font-size: 0.95rem; color: #FFFFFF;">Unsur ${el}</strong>
+                            <span style="font-size: 0.74rem; font-weight: 800; color: ${isEqual ? '#6EE7B7' : '#FCD34D'};">
+                                ${isEqual ? '✓ Setara' : '⚠ Belum Sama'}
+                            </span>
+                        </div>
+                        <div class="atom-bar-compare">
+                            <div style="text-align: right; color: #93C5FD;">Kiri: ${lVal}</div>
+                            <div style="color: #94A3B8;">|</div>
+                            <div style="text-align: left; color: #6EE7B7;">Kanan: ${rVal}</div>
+                        </div>
+                        <div class="atom-bar-compare" style="margin-top: 0.25rem;">
+                            <div class="bar-left-wrap"><div class="bar-fill-l" style="width: ${lPct}%;"></div></div>
+                            <div style="font-size: 0.75rem;">${isEqual ? '=' : '&ne;'}</div>
+                            <div class="bar-right-wrap"><div class="bar-fill-r" style="width: ${rPct}%;"></div></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function gcd(a, b) {
+            return b === 0 ? a : gcd(b, a % b);
+        }
+
+        function checkEquationBalance() {
+            const eq = equationsBank[activeEqIdx];
+            const leftAtoms = {};
+            const rightAtoms = {};
+            const allElements = new Set();
+
+            eq.reactants.forEach((sp, i) => {
+                const c = currentCoefs[i];
+                Object.entries(sp.atoms).forEach(([el, cnt]) => {
+                    allElements.add(el);
+                    leftAtoms[el] = (leftAtoms[el] || 0) + c * cnt;
+                });
+            });
+
+            const offset = eq.reactants.length;
+            eq.products.forEach((sp, i) => {
+                const c = currentCoefs[offset + i];
+                Object.entries(sp.atoms).forEach(([el, cnt]) => {
+                    allElements.add(el);
+                    rightAtoms[el] = (rightAtoms[el] || 0) + c * cnt;
+                });
+            });
+
+            let unbalancedEls = [];
+            allElements.forEach(el => {
+                if ((leftAtoms[el] || 0) !== (rightAtoms[el] || 0)) {
+                    unbalancedEls.push(`${el} (Kiri: ${leftAtoms[el] || 0}, Kanan: ${rightAtoms[el] || 0})`);
+                }
+            });
+
+            const fb = document.getElementById('bal-feedback');
+            fb.style.display = 'block';
+
+            if (unbalancedEls.length > 0) {
+                fb.style.background = '#FEF2F2';
+                fb.style.border = '1.5px solid #F87171';
+                fb.style.color = '#991B1B';
+                fb.innerHTML = `❌ <strong>Belum Setara!</strong> Jumlah atom unsur berikut belum sama: <strong>${unbalancedEls.join('; ')}</strong>. Sesuaikan lagi angka koefisiennya!`;
+                return;
+            }
+
+            // Cek apakah koefisien sudah merupakan perbandingan bilangan bulat terkecil
+            const commonDivisor = currentCoefs.reduce((acc, val) => gcd(acc, val));
+            if (commonDivisor > 1) {
+                fb.style.background = '#FFFBEB';
+                fb.style.border = '1.5px solid #F59E0B';
+                fb.style.color = '#92400E';
+                fb.innerHTML = `⚠️ <strong>Jumlah atom sudah sama, namun koefisien belum paling sederhana!</strong> Semua koefisien masih dapat dibagi dengan <strong>${commonDivisor}</strong>.`;
+            } else {
+                fb.style.background = '#ECFDF5';
+                fb.style.border = '1.5px solid #10B981';
+                fb.style.color = '#065F46';
+                fb.innerHTML = `🎉 <strong>TEPAT SEKALI! Persamaan reaksi sudah SETARA sempurna!</strong> Jumlah setiap jenis atom di sisi reaktan sama dengan di sisi produk (memenuhi Hukum Kekekalan Massa Lavoisier).`;
+            }
+        }
+
+        // =========================================================================
+        // 4. TAB 2 - SIMULASI 2: EKSPERIMEN VIRTUAL HUKUM LAVOISIER
+        // =========================================================================
+        const lavoisierExperiments = [
+            {
+                title: "1. Larutan Pb(NO₃)₂ + Larutan KI",
+                subtitle: "Menghasilkan endapan kuning cerah Timbal(II) Iodida (PbI₂)",
+                eq: "Pb(NO<sub>3</sub>)<sub>2(aq)</sub> + 2 KI<sub>(aq)</sub> &rarr; PbI<sub>2(s)</sub> &darr; + 2 KNO<sub>3(aq)</sub>",
+                massBefore: "142,50",
+                massAfter: "142,50",
+                tempBefore: "27,0 °C",
+                tempAfter: "27,2 °C",
+                liquidBefore: "rgba(186, 230, 253, 0.45)",
+                liquidAfter: "rgba(254, 240, 138, 0.4)",
+                hasPrecipitate: true,
+                precipColor: "#FACC15",
+                hasBubbles: false,
+                obsBefore: "Tabung Erlenmeyer tertutup rapat berisi larutan Pb(NO₃)₂ jernih dan tabung kecil berisi larutan KI jernih di atas neraca digital (142,50 gram).",
+                obsAfter: "<strong>Gejala Reaksi:</strong> Terbentuk <strong>endapan kuning cerah PbI₂</strong> di dasar labu! Meskipun wujud dan warna berubah drastis, neraca tetap menunjukkan <strong>142,50 gram</strong> (Hukum Lavoisier terbukti)."
+            },
+            {
+                title: "2. Pita Magnesium (Mg) + Larutan HCl",
+                subtitle: "Menghasilkan gelembung gas Hidrogen (H₂) & reaksi eksoterm",
+                eq: "Mg<sub>(s)</sub> + 2 HCl<sub>(aq)</sub> &rarr; MgCl<sub>2(aq)</sub> + H<sub>2(g)</sub> &uarr;",
+                massBefore: "118,40",
+                massAfter: "118,40",
+                tempBefore: "27,0 °C",
+                tempAfter: "44,5 °C",
+                liquidBefore: "rgba(186, 230, 253, 0.45)",
+                liquidAfter: "rgba(186, 230, 253, 0.55)",
+                hasPrecipitate: false,
+                precipColor: "",
+                hasBubbles: true,
+                obsBefore: "Pita logam magnesium siap dijatuhkan ke dalam larutan HCl di dalam labu Erlenmeyer bersumbat karet rapat (massa awal 118,40 gram, suhu 27,0 °C).",
+                obsAfter: "<strong>Gejala Reaksi:</strong> Muncul <strong>gelembung gas H₂</strong> dan termometer melonjak naik hingga <strong>44,5 °C (Reaksi Eksoterm)</strong>. Karena sumbat tertutup rapat menahan gas H₂, massa total tetap <strong>118,40 gram</strong>!"
+            },
+            {
+                title: "3. Soda Kue (NaHCO₃) + Asam Cuka (CH₃COOH)",
+                subtitle: "Menghasilkan gas Karbon Dioksida (CO₂) & reaksi endoterm",
+                eq: "NaHCO<sub>3(s)</sub> + CH<sub>3</sub>COOH<sub>(aq)</sub> &rarr; CH<sub>3</sub>COONa<sub>(aq)</sub> + H<sub>2</sub>O<sub>(l)</sub> + CO<sub>2(g)</sub>",
+                massBefore: "135,80",
+                massAfter: "135,80",
+                tempBefore: "27,0 °C",
+                tempAfter: "21,5 °C",
+                liquidBefore: "rgba(226, 232, 240, 0.45)",
+                liquidAfter: "rgba(226, 232, 240, 0.65)",
+                hasPrecipitate: false,
+                precipColor: "",
+                hasBubbles: true,
+                obsBefore: "Serbuk soda kue (NaHCO₃) dan larutan cuka dapur (CH₃COOH) berada terpisah di dalam labu Erlenmeyer bersumbat rapat (massa awal 135,80 gram, suhu 27,0 °C).",
+                obsAfter: "<strong>Gejala Reaksi:</strong> Terjadi pembuihan hebat oleh <strong>gas CO₂</strong> dan suhu turun menjadi <strong>21,5 °C (Reaksi Endoterm)</strong>. Karena gas CO₂ terperangkap di dalam sistem tertutup, massa tetap <strong>135,80 gram</strong>!"
+            },
+            {
+                title: "4. Larutan FeCl₃ + Larutan NaOH",
+                subtitle: "Menghasilkan endapan cokelat kemerahan Besi(III) Hidroksida Fe(OH)₃",
+                eq: "FeCl<sub>3(aq)</sub> + 3 NaOH<sub>(aq)</sub> &rarr; Fe(OH)<sub>3(s)</sub> &darr; + 3 NaCl<sub>(aq)</sub>",
+                massBefore: "126,20",
+                massAfter: "126,20",
+                tempBefore: "27,0 °C",
+                tempAfter: "28,8 °C",
+                liquidBefore: "rgba(253, 186, 116, 0.5)",
+                liquidAfter: "rgba(186, 230, 253, 0.35)",
+                hasPrecipitate: true,
+                precipColor: "#9A3412",
+                hasBubbles: false,
+                obsBefore: "Larutan besi(III) klorida kuning kecokelatan dan larutan NaOH bening ditimbang dalam sistem tertutup di atas neraca (126,20 gram).",
+                obsAfter: "<strong>Gejala Reaksi:</strong> Terbentuk <strong>endapan seperti agar-agar berwarna cokelat kemerahan Fe(OH)₃</strong>! Massa sebelum dan sesudah reaksi tetap sama persis yaitu <strong>126,20 gram</strong>."
+            }
+        ];
+
+        let activeLavIdx = 0;
+        let isLavMixed = false;
+
+        function renderLavChoices() {
+            const box = document.getElementById('lavoisier-choices');
+            box.innerHTML = lavoisierExperiments.map((item, idx) => `
+                <button class="exp-choice-btn ${idx === 0 ? 'active' : ''}" id="lav-btn-${idx}" onclick="selectLavExp(${idx})">
+                    <strong>${item.title}</strong>
+                    <span>${item.subtitle}</span>
+                </button>
+            `).join('');
+        }
+
+        function selectLavExp(idx) {
+            activeLavIdx = idx;
+            isLavMixed = false;
+            document.querySelectorAll('.exp-choice-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+            renderLavStage();
+        }
+
+        function runLavoisierMix() {
+            isLavMixed = true;
+            renderLavStage();
+        }
+
+        function resetLavoisierExp() {
+            isLavMixed = false;
+            renderLavStage();
+        }
+
+        function renderLavStage() {
+            const exp = lavoisierExperiments[activeLavIdx];
+            document.getElementById('lav-exp-title').textContent = exp.title;
+
+            const massNow = isLavMixed ? exp.massAfter : exp.massBefore;
+            const tempNow = isLavMixed ? exp.tempAfter : exp.tempBefore;
+            const liqColor = isLavMixed ? exp.liquidAfter : exp.liquidBefore;
+
+            const precipSvg = (isLavMixed && exp.hasPrecipitate)
+                ? `<path d="M 118 134 Q 150 128 182 134 L 186 144 L 114 144 Z" fill="${exp.precipColor}" />`
+                : '';
+
+            const bubblesSvg = (isLavMixed && exp.hasBubbles)
+                ? `
+                    <circle cx="136" cy="128" r="3.5" fill="#FFFFFF" />
+                    <circle cx="154" cy="118" r="4.5" fill="#FFFFFF" />
+                    <circle cx="145" cy="105" r="3.5" fill="#FFFFFF" />
+                    <circle cx="162" cy="95" r="4" fill="#FFFFFF" />
+                  `
+                : '';
+
+            const svg = document.getElementById('lavoisier-svg');
+            svg.innerHTML = `
+                <!-- Cairan di dalam Labu Erlenmeyer -->
+                <path d="M 126 105 L 174 105 L 188 144 L 112 144 Z" fill="${liqColor}" />
+                ${precipSvg}
+                ${bubblesSvg}
+
+                <!-- Tabung Reaksi Kecil di Dalam (Miring saat dicampur) -->
+                <g transform="${isLavMixed ? 'rotate(65 150 115)' : 'rotate(12 150 115)'}">
+                    <rect x="144" y="88" width="12" height="44" rx="4" fill="rgba(255,255,255,0.22)" stroke="#94A3B8" stroke-width="1.5" />
+                </g>
+
+                <!-- Dinding Labu Erlenmeyer & Sumbat Karet Tertutup -->
+                <path d="M 138 42 L 162 42 L 162 72 L 190 142 Q 192 147 185 147 L 115 147 Q 108 147 110 142 L 138 72 Z"
+                      fill="none" stroke="#CBD5E1" stroke-width="3" />
+                <!-- Sumbat Karet Merah -->
+                <polygon points="136,30 164,30 161,44 139,44" fill="#E11D48" />
+
+                <!-- Neraca Digital di Bawah Labu -->
+                <rect x="75" y="150" width="150" height="44" rx="8" fill="#334155" stroke="#64748B" stroke-width="2" />
+                <rect x="95" y="160" width="110" height="24" rx="5" fill="#0F172A" />
+                <text x="150" y="177" text-anchor="middle" fill="#34D399" font-size="14" font-family="monospace" font-weight="bold">
+                    ${massNow} g
+                </text>
+
+                <!-- Panel Termometer & Status di Sebelah Kanan -->
+                <rect x="245" y="34" width="155" height="158" rx="12" fill="rgba(255,255,255,0.06)" stroke="#475569" stroke-width="1.5" />
+                <text x="322" y="58" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="bold">STATUS PENGUKURAN</text>
+                <text x="322" y="80" text-anchor="middle" fill="#FEF08A" font-size="13" font-weight="bold">
+                    ${isLavMixed ? 'SESUDAH REAKSI' : 'SEBELUM REAKSI'}
+                </text>
+                <text x="322" y="110" text-anchor="middle" fill="#7DD3FC" font-size="12" font-weight="bold">
+                    🌡️ Suhu: ${tempNow}
+                </text>
+                <text x="322" y="136" text-anchor="middle" fill="#6EE7B7" font-size="12" font-weight="bold">
+                    ⚖️ Massa: ${massNow} g
+                </text>
+                <text x="322" y="166" text-anchor="middle" fill="#CBD5E1" font-size="10">
+                    ${isLavMixed ? 'Massa Tetap (Lavoisier)' : 'Klik Campurkan Pereaksi'}
+                </text>
+            `;
+
+            document.getElementById('lav-obs-box').innerHTML = `
+                <div style="color:#A5B4FC; font-weight:800; margin-bottom:0.25rem;">Persamaan Reaksi: ${exp.eq}</div>
+                <div style="color:#E2E8F0;">${isLavMixed ? exp.obsAfter : exp.obsBefore}</div>
+            `;
+        }
+
+        // =========================================================================
+        // 5. TAB 3: CONTOH SOAL & PEMBAHASAN (5 BUTIR SOAL KOMPREHENSIF)
+        // =========================================================================
+        const examplesData = [
+            {
+                num: 1,
+                topic: "Identifikasi Ciri Reaksi Kimia & Eksoterm vs Endoterm",
+                q: "Perhatikan empat peristiwa perubahan zat berikut dalam kehidupan sehari-hari:\n(1) Pencampuran kapur tohor (CaO) dengan air membuat dinding wadah terasa panas dan air tampak keruh.\n(2) Es batu mencair menjadi air di dalam gelas.\n(3) Larutan soda kue dicampur cuka dapur menghasilkan banyak gelembung gas dan dinding gelas terasa dingin.\n(4) Gula pasir larut saat diaduk dalam air teh hangat.\n\nManakah peristiwa yang termasuk reaksi kimia? Tentukan pula ciri reaksi dan jenis perubahan kalornya (eksoterm atau endoterm)!",
+                konsep: "Reaksi kimia menghasilkan zat baru yang disertai ciri-ciri makroskopis (perubahan warna, endapan, gas, atau perubahan suhu).\n• Eksoterm = melepaskan kalor ke lingkungan (suhu lingkungan naik / terasa panas).\n• Endoterm = menyerap kalor dari lingkungan (suhu lingkungan turun / terasa dingin).",
+                langkah: "• Peristiwa (2) es mencair dan (4) gula melarut hanya merupakan perubahan fisika (tidak terbentuk zat baru).\n• Peristiwa (1) adalah REAKSI KIMIA: CaO + H₂O → Ca(OH)₂. Cirinya adalah perubahan suhu naik (terasa panas → reaksi EKSOTERM) dan kekeruhan/endapan.\n• Peristiwa (3) adalah REAKSI KIMIA: NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂. Cirinya adalah terbentuknya gas CO₂ dan suhu turun (terasa dingin → reaksi ENDOTERM).",
+                akhir: "Reaksi kimia ditunjukkan oleh nomor (1) [Eksoterm] dan nomor (3) [Terbentuk gas & Endoterm]."
+            },
+            {
+                num: 2,
+                topic: "Komponen Persamaan Reaksi & Menghitung Jumlah Atom",
+                q: "Diberikan persamaan reaksi kimia setara untuk pembakaran sempurna gas propana (bahan bakar LPG):\nC₃H₈(g) + 5 O₂(g) → 3 CO₂(g) + 4 H₂O(g)\n\nTentukan:\na. Zat-zat yang bertindak sebagai reaktan dan produk!\nb. Angka koefisien reaksi dari setiap zat secara berurutan!\nc. Jumlah total atom C, atom H, dan atom O di sisi produk!",
+                konsep: "• Reaktan berada di sebelah kiri tanda panah (→), sedangkan produk berada di sebelah kanan tanda panah.\n• Jumlah atom suatu unsur = Koefisien × Indeks (subskrip).",
+                langkah: "a. Reaktan (pereaksi): C₃H₈ dan O₂.   Produk (hasil reaksi): CO₂ dan H₂O.\nb. Koefisien reaksi berurutan dari kiri ke kanan: 1, 5, 3, dan 4 (koefisien 1 tidak ditulis di depan C₃H₈).\nc. Menghitung jumlah atom di sisi produk (3 CO₂ + 4 H₂O):\n   • Jumlah atom C = 3 × 1 = 3 atom C\n   • Jumlah atom H = 4 × 2 = 8 atom H\n   • Jumlah atom O = (3 × 2) + (4 × 1) = 6 + 4 = 10 atom O",
+                akhir: "a. Reaktan: C₃H₈, O₂ | Produk: CO₂, H₂O;   b. Koefisien: 1, 5, 3, 4;   c. Atom C = 3, H = 8, O = 10."
+            },
+            {
+                num: 3,
+                topic: "Penyetaraan Persamaan Reaksi Kimia Bertahap",
+                q: "Setarakan persamaan reaksi kimia berikut ini dengan menentukan nilai koefisien a, b, c, dan d yang paling sederhana:\na Al(s) + b H₂SO₄(aq) → c Al₂(SO₄)₃(aq) + d H₂(g)",
+                konsep: "Aturan penyetaraan: Ubah hanya angka koefisien di depan rumus kimia (bukan indeks) agar jumlah tiap jenis atom di kiri sama dengan di kanan.",
+                langkah: "1. Setarakan atom logam Aluminium (Al):\n   Di kanan terdapat 2 atom Al pada Al₂(SO₄)₃, maka koefisien Al di kiri harus 2 (a = 2, c = 1).\n\n2. Setarakan gugus sulfat (SO₄) atau atom Belerang (S):\n   Di kanan terdapat 3 gugus SO₄ pada Al₂(SO₄)₃, maka di kiri H₂SO₄ diberi koefisien 3 (b = 3).\n\n3. Setarakan atom Hidrogen (H):\n   Di kiri pada 3 H₂SO₄ terdapat 3 × 2 = 6 atom H. Agar di kanan juga terdapat 6 atom H, maka H₂ diberi koefisien 3 (d = 3).\n\n4. Persamaan reaksi setara lengkap:\n   2 Al(s) + 3 H₂SO₄(aq) → Al₂(SO₄)₃(aq) + 3 H₂(g)",
+                akhir: "Nilai koefisien setara berturut-turut: a = 2, b = 3, c = 1, dan d = 3."
+            },
+            {
+                num: 4,
+                topic: "Perhitungan Massa Berdasarkan Hukum Kekekalan Massa (Lavoisier)",
+                q: "Sebanyak 12 gram logam magnesium (Mg) dibakar sempurna di dalam wadah tertutup yang berisi gas oksigen (O₂) sehingga seluruh magnesium habis bereaksi dan menghasilkan 20 gram serbuk putih magnesium oksida (MgO).\na. Berapakah massa gas oksigen (O₂) yang ikut bereaksi?\nb. Jika 24 gram logam magnesium dibakar dengan cara yang sama, berapa gram magnesium oksida (MgO) yang akan terbentuk?",
+                konsep: "Hukum Kekekalan Massa (Lavoisier): Massa total zat sebelum reaksi = Massa total zat sesudah reaksi.\nPersamaan reaksi: 2 Mg(s) + O₂(g) → 2 MgO(s)",
+                langkah: "a. Massa Mg + Massa O₂ = Massa MgO\n   12 gram + Massa O₂ = 20 gram\n   Massa O₂ = 20 gram − 12 gram = 8 gram\n\nb. Perbandingan massa Mg : O₂ : MgO = 12 : 8 : 20 = 3 : 2 : 5.\n   Jika massa Mg dilipatgandakan menjadi 24 gram (2 × 12 gram), maka massa MgO yang terbentuk juga menjadi 2 × 20 gram = 40 gram.",
+                akhir: "a. Massa gas oksigen yang bereaksi = 8 gram;   b. Massa MgO yang terbentuk = 40 gram."
+            },
+            {
+                num: 5,
+                topic: "Klasifikasi Jenis Reaksi Kimia & Penerapannya",
+                q: "Klasifikasikan keempat persamaan reaksi kimia berikut ke dalam jenis reaksi sintesis, dekomposisi, penggantian tunggal, atau penggantian ganda:\n(1) 2 KClO₃(s) → 2 KCl(s) + 3 O₂(g)\n(2) Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)\n(3) N₂(g) + 3 H₂(g) → 2 NH₃(g)\n(4) HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)",
+                konsep: "• Sintesis: A + B → AB (penggabungan)\n• Dekomposisi: AB → A + B (penguraian)\n• Penggantian Tunggal: A + BC → AC + B\n• Penggantian Ganda: AB + CD → AD + CB",
+                langkah: "• Persamaan (1): Satu senyawa KClO₃ terurai menjadi KCl dan gas O₂ → Reaksi DEKOMPOSISI.\n• Persamaan (2): Unsur logam Zn menggantikan posisi Cu dalam senyawa CuSO₄ → Reaksi PENGGANTIAN TUNGGAL.\n• Persamaan (3): Dua unsur sederhana (N₂ dan H₂) bergabung membentuk satu senyawa NH₃ → Reaksi SINTESIS.\n• Persamaan (4): Ion H⁺ dan Na⁺ saling bertukar pasangan anion Cl⁻ dan OH⁻ → Reaksi PENGGANTIAN GANDA (penetralan).",
+                akhir: "(1) Dekomposisi, (2) Penggantian Tunggal, (3) Sintesis, dan (4) Penggantian Ganda."
+            }
+        ];
+
+        function renderExamples() {
+            const container = document.getElementById('examples-container');
+            container.innerHTML = examplesData.map((ex, idx) => `
+                <div class="ex-card">
+                    <div class="ex-head">
+                        <span class="ex-num">Contoh Soal #${ex.num}</span>
+                        <span class="ex-topic">${ex.topic}</span>
+                    </div>
+                    <p class="ex-q-text">${ex.q}</p>
+                    <button class="btn-sol" id="btn-sol-${idx}" onclick="toggleExample(${idx})">
+                        👁️ Lihat Pembahasan Langkah demi Langkah
+                    </button>
+                    <div class="ex-sol-box" id="sol-box-${idx}">
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Diketahui / Konsep:</span>\n${ex.konsep}</div>
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Langkah Penyelesaian:</span>\n${ex.langkah}</div>
+                        <div class="sol-step"><span class="sol-lbl">Jawaban Akhir:</span> <span class="final-ans-pill">${ex.akhir}</span></div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleExample(idx) {
+            const box = document.getElementById(`sol-box-${idx}`);
+            const btn = document.getElementById(`btn-sol-${idx}`);
+            box.classList.toggle('open');
+            btn.textContent = box.classList.contains('open') ? '🙈 Sembunyikan Pembahasan' : '👁️ Lihat Pembahasan Langkah demi Langkah';
+        }
+
+        let allExamplesVisible = false;
+        function toggleAllExamples() {
+            allExamplesVisible = !allExamplesVisible;
+            document.getElementById('btn-toggle-all').textContent = allExamplesVisible ? 'Sembunyikan Semua' : 'Tampilkan Semua';
+            examplesData.forEach((_, idx) => {
+                const box = document.getElementById(`sol-box-${idx}`);
+                const btn = document.getElementById(`btn-sol-${idx}`);
+                if (allExamplesVisible) {
+                    box.classList.add('open');
+                    btn.textContent = '🙈 Sembunyikan Pembahasan';
+                } else {
+                    box.classList.remove('open');
+                    btn.textContent = '👁️ Lihat Pembahasan Langkah demi Langkah';
+                }
+            });
+        }
+
+        // =========================================================================
+        // 6. TAB 4: LATIHAN SOAL INTERAKTIF (10 BUTIR PILIHAN GANDA)
+        // =========================================================================
+        const quizData = [
+            {
+                id: 1,
+                q: "Perhatikan pernyataan berikut:\n(1) Terbentuknya zat baru yang sifatnya berbeda dari zat asal.\n(2) Hanya terjadi perubahan wujud dan ukuran tanpa zat baru.\n(3) Dapat disertai perubahan warna, terbentuknya gas, atau endapan.\n(4) Komposisi penyusun atom-atom di dalam molekul tetap sama.\n\nCiri utama yang membedakan reaksi kimia dari perubahan fisika ditunjukkan oleh nomor...",
+                opts: ["(1) dan (2)", "(1) dan (3)", "(2) dan (4)", "(3) dan (4)"],
+                ans: 1,
+                exp: "Reaksi kimia selalu menghasilkan zat baru (1) dan umumnya ditandai gejala makroskopis seperti perubahan warna, gas, endapan, atau perubahan suhu (3)."
+            },
+            {
+                id: 2,
+                q: "Ketika serbuk amonium klorida (NH₄Cl) dicampurkan dengan kristal barium hidroksida di dalam gelas kimia, dinding gelas terasa sangat dingin hingga air di bawah gelas dapat membeku. Peristiwa ini menunjukkan bahwa reaksi tersebut bersifat...",
+                opts: [
+                    "Eksoterm, karena sistem melepaskan kalor ke lingkungan",
+                    "Endoterm, karena sistem menyerap kalor dari lingkungan",
+                    "Eksoterm, karena suhu lingkungan mengalami kenaikan drastis",
+                    "Isoterm, karena tidak terjadi perpindahan energi kalor"
+                ],
+                ans: 1,
+                exp: "Dinding gelas (lingkungan) terasa dingin karena sistem reaksi menyerap energi kalor dari lingkungan; peristiwa ini disebut reaksi endoterm."
+            },
+            {
+                id: 3,
+                q: "Perhatikan persamaan reaksi kimia berikut:\n2 Fe(s) + 3 H₂SO₄(aq) → Fe₂(SO₄)₃(aq) + 3 H₂(g)\n\nZat-zat yang berperan sebagai reaktan (pereaksi) dan wujud zat Fe₂(SO₄)₃ secara berturut-turut adalah...",
+                opts: [
+                    "Fe₂(SO₄)₃ dan H₂; berwujud padat",
+                    "Fe dan H₂SO₄; larut dalam air (aqueous)",
+                    "Fe dan H₂; berwujud gas",
+                    "H₂SO₄ dan Fe₂(SO₄)₃; berwujud cair murni"
+                ],
+                ans: 1,
+                exp: "Reaktan terletak di sebelah kiri tanda panah yaitu Fe dan H₂SO₄, sedangkan tanda (aq) pada Fe₂(SO₄)₃ berarti larutan dalam air (aqueous)."
+            },
+            {
+                id: 4,
+                q: "Dalam penulisan persamaan reaksi 3 Ca(OH)₂(aq) + 2 H₃PO₄(aq) → Ca₃(PO₄)₂(s) + 6 H₂O(l), jumlah total atom Oksigen (O) di sebelah kiri tanda panah adalah...",
+                opts: ["6 atom", "8 atom", "12 atom", "14 atom"],
+                ans: 3,
+                exp: "Pada 3 Ca(OH)₂ terdapat 3 × 2 = 6 atom O, dan pada 2 H₃PO₄ terdapat 2 × 4 = 8 atom O. Total atom O di kiri = 6 + 8 = 14 atom."
+            },
+            {
+                id: 5,
+                q: "Dalam menyetarakan persamaan reaksi kimia yang belum setara, aturan yang WAJIB dipatuhi adalah...",
+                opts: [
+                    "Mengubah angka indeks (subskrip) di belakang lambang unsur agar jumlah atom sama",
+                    "Menghapus salah satu zat produk yang jumlah atomnya berlebih",
+                    "Hanya mengubah angka koefisien di depan rumus kimia tanpa mengubah angka indeks",
+                    "Menambahkan unsur baru di sisi reaktan agar massa menjadi seimbang"
+                ],
+                ans: 2,
+                exp: "Mengubah angka indeks akan mengubah rumus dan identitas zat kimia. Penyetaraan hanya boleh dilakukan dengan mengubah angka koefisien di depan rumus kimia."
+            },
+            {
+                id: 6,
+                q: "Perhatikan persamaan reaksi pembakaran gas etana yang belum setara berikut:\na C₂H₆(g) + b O₂(g) → c CO₂(g) + d H₂O(g)\n\nAgar persamaan reaksi tersebut setara dengan bilangan bulat paling sederhana, nilai koefisien a, b, c, dan d berturut-turut adalah...",
+                opts: [
+                    "1, 3, 2, dan 3",
+                    "2, 7, 4, dan 6",
+                    "2, 5, 4, dan 6",
+                    "1, 7, 2, dan 3"
+                ],
+                ans: 1,
+                exp: "Dengan a = 2 (2 C₂H₆): atom C = 4 → c = 4 (4 CO₂); atom H = 12 → d = 6 (6 H₂O). Total atom O di kanan = (4×2) + (6×1) = 14 → b = 7 (7 O₂). Jadi: 2, 7, 4, 6."
+            },
+            {
+                id: 7,
+                q: "Antoine Lavoisier melakukan percobaan memanaskan logam raksa (merkuri) di dalam wadah kaca tertutup rapat sehingga terbentuk serbuk raksa(II) oksida. Hasil penimbangan menunjukkan bahwa...",
+                opts: [
+                    "Massa zat sesudah reaksi lebih kecil karena sebagian zat menguap",
+                    "Massa zat sesudah reaksi lebih besar karena bertambahnya panas",
+                    "Massa total zat sebelum reaksi sama dengan massa total zat sesudah reaksi",
+                    "Massa raksa berkurang setengahnya tanpa membentuk senyawa baru"
+                ],
+                ans: 2,
+                exp: "Sesuai Hukum Kekekalan Massa (Lavoisier), dalam sistem tertutup massa total zat sebelum reaksi selalu sama dengan massa total zat sesudah reaksi."
+            },
+            {
+                id: 8,
+                q: "Sebanyak 16 gram serbuk belerang (S) dibakar sempurna dengan 16 gram gas oksigen (O₂) di dalam ruang tertutup membentuk gas belerang dioksida (SO₂). Massa gas belerang dioksida yang dihasilkan adalah...",
+                opts: ["8 gram", "16 gram", "32 gram", "48 gram"],
+                ans: 2,
+                exp: "Berdasarkan Hukum Kekekalan Massa: Massa SO₂ = Massa S + Massa O₂ = 16 gram + 16 gram = 32 gram."
+            },
+            {
+                id: 9,
+                q: "Perhatikan persamaan reaksi berikut:\n2 H₂O₂(aq) → 2 H₂O(l) + O₂(g)\n\nBerdasarkan pola perubahan zatnya, reaksi penguraian larutan hidrogen peroksida (H₂O₂) menjadi air dan gas oksigen termasuk jenis reaksi...",
+                opts: [
+                    "Sintesis (Penggabungan)",
+                    "Dekomposisi (Penguraian)",
+                    "Penggantian Tunggal",
+                    "Penggantian Ganda"
+                ],
+                ans: 1,
+                exp: "Satu senyawa tunggal (H₂O₂) terurai menjadi dua zat yang lebih sederhana (H₂O dan O₂), sesuai pola AB → A + B (reaksi dekomposisi)."
+            },
+            {
+                id: 10,
+                q: "Ketika sepotong logam seng (Zn) dimasukkan ke dalam larutan asam klorida (HCl), terbentuk larutan seng klorida (ZnCl₂) dan gelembung gas hidrogen (H₂) dengan persamaan: Zn(s) + 2 HCl(aq) → ZnCl₂(aq) + H₂(g). Reaksi ini termasuk jenis reaksi...",
+                opts: [
+                    "Dekomposisi",
+                    "Sintesis",
+                    "Penggantian Tunggal",
+                    "Penggantian Ganda"
+                ],
+                ans: 2,
+                exp: "Unsur tunggal Zn menggantikan kedudukan atom H dalam senyawa HCl membentuk ZnCl₂ dan melepaskan gas H₂ (pola A + BC → AC + B: penggantian tunggal)."
+            }
+        ];
+
+        let userChoices = new Array(quizData.length).fill(null);
+        let quizGraded = false;
+
+        function renderJumpBar() {
+            const bar = document.getElementById('q-jump-bar');
+            const title = `<span style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-right: 0.3rem;">Navigasi Nomor:</span>`;
+            const dots = quizData.map((q, idx) => {
+                let cls = 'q-dot';
+                if (!quizGraded) {
+                    if (userChoices[idx] !== null) cls += ' answered';
+                } else {
+                    cls += userChoices[idx] === q.ans ? ' ok' : ' bad';
+                }
+                return `<button class="${cls}" onclick="jumpToQ(${idx})">${q.id}</button>`;
+            }).join('');
+            bar.innerHTML = title + dots;
+        }
+
+        function jumpToQ(idx) {
+            const el = document.getElementById(`quiz-item-${idx}`);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-list-container');
+            const letters = ['A', 'B', 'C', 'D'];
+
+            container.innerHTML = quizData.map((item, qIdx) => {
+                const chosen = userChoices[qIdx];
+
+                return `
+                    <div class="quiz-card" id="quiz-item-${qIdx}">
+                        <div class="quiz-top">
+                            <div class="quiz-num-label">
+                                <span>${item.id}</span>
+                                Butir Soal Nomor ${item.id}
+                            </div>
+                            ${chosen !== null && !quizGraded ? '<span style="font-size: 0.74rem; font-weight: 700; color: #4F46E5;">✓ Terpilih</span>' : ''}
+                        </div>
+                        <p class="quiz-q">${item.q}</p>
+                        <div class="opts-col">
+                            ${item.opts.map((optStr, oIdx) => {
+                                let cls = 'opt-btn';
+                                let badge = '';
+
+                                if (!quizGraded) {
+                                    if (chosen === oIdx) cls += ' selected';
+                                } else {
+                                    if (oIdx === item.ans) {
+                                        cls += ' correct';
+                                        badge = '✅ Kunci Jawaban';
+                                    } else if (chosen === oIdx && chosen !== item.ans) {
+                                        cls += ' wrong';
+                                        badge = '❌ Jawabanmu';
+                                    }
+                                }
+
+                                return `
+                                    <button class="${cls}" onclick="pickOption(${qIdx}, ${oIdx})" ${quizGraded ? 'disabled' : ''}>
+                                        <span class="opt-left">
+                                            <span class="opt-letter">${letters[oIdx]}</span>
+                                            <span>${optStr}</span>
+                                        </span>
+                                        ${badge ? `<span style="font-size: 0.78rem; font-weight: 800; white-space: nowrap;">${badge}</span>` : ''}
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        ${quizGraded ? `
+                            <div class="quiz-exp ${chosen === item.ans ? 'is-ok' : ''}">
+                                <strong>${chosen === item.ans ? '🎉 Jawaban Benar!' : `💡 Kunci: ${letters[item.ans]} • Pembahasan Singkat:`}</strong><br>
+                                ${item.exp}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            const doneCount = userChoices.filter(x => x !== null).length;
+            document.getElementById('quiz-progress-lbl').textContent = `${doneCount} / 10`;
+            renderJumpBar();
+        }
+
+        function pickOption(qIdx, oIdx) {
+            if (quizGraded) return;
+            userChoices[qIdx] = oIdx;
+            document.getElementById('quiz-warn').style.display = 'none';
+            renderQuiz();
+        }
+
+        function gradeQuiz() {
+            const firstUnanswered = userChoices.findIndex(x => x === null);
+            if (firstUnanswered !== -1) {
+                const warn = document.getElementById('quiz-warn');
+                warn.style.display = 'block';
+                warn.textContent = `⚠️ Soal nomor ${firstUnanswered + 1} belum dijawab. Silakan lengkapi seluruh 10 soal terlebih dahulu!`;
+                jumpToQ(firstUnanswered);
+                const card = document.getElementById(`quiz-item-${firstUnanswered}`);
+                card.style.borderColor = '#D97706';
+                setTimeout(() => { card.style.borderColor = '#E2E8F0'; }, 2000);
+                return;
+            }
+
+            quizGraded = true;
+            let rightCount = 0;
+            quizData.forEach((item, idx) => {
+                if (userChoices[idx] === item.ans) rightCount++;
+            });
+
+            const wrongCount = quizData.length - rightCount;
+            const totalScore = rightCount * 10;
+
+            const nama = document.getElementById('siswa-nama').value.trim() || 'Siswa Kelas IX';
+            const kelas = document.getElementById('siswa-kelas').value.trim() || '-';
+
+            document.getElementById('result-score').textContent = totalScore;
+            document.getElementById('result-student').textContent = `Nama Siswa: ${nama}  |  Kelas: ${kelas}`;
+            document.getElementById('result-stats').textContent = `✅ Jawaban Benar: ${rightCount} soal   •   ❌ Jawaban Salah: ${wrongCount} soal`;
+
+            let predikat = 'Terus Semangat Berlatih!';
+            if (totalScore >= 90) predikat = '🏆 Predikat: SANGAT BAIK (Tuntas Istimewa)';
+            else if (totalScore >= 75) predikat = '🌟 Predikat: BAIK (Tuntas KKM)';
+            else predikat = '📘 Predikat: PERLU PEMBINAAN (Pelajari Pembahasan di Bawah)';
+
+            document.getElementById('result-predikat').textContent = predikat;
+            document.getElementById('result-banner').classList.add('show');
+            document.getElementById('btn-submit-eval').disabled = true;
+
+            renderQuiz();
+            document.getElementById('result-banner').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function resetQuiz() {
+            userChoices = new Array(quizData.length).fill(null);
+            quizGraded = false;
+            document.getElementById('result-banner').classList.remove('show');
+            document.getElementById('quiz-warn').style.display = 'none';
+            document.getElementById('btn-submit-eval').disabled = false;
+            renderQuiz();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // =========================================================================
+        // 7. INISIALISASI HALAMAN SAAT DIMUAT
+        // =========================================================================
+        window.addEventListener('DOMContentLoaded', () => {
+            selectChemConcept(0);
+            selectCiriReaksi(0);
+            filterRxTypes('all', null);
+            renderEquationSelectors();
+            selectEquation(0);
+            renderLavChoices();
+            selectLavExp(0);
+            renderExamples();
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>
